@@ -1,0 +1,107 @@
+[
+  {
+    "id": "tokyo-night",
+    "name": "Tokyo Night",
+    "author": "Beekeeper Studio",
+    "description": "A theme that celebrates the lights of Downtown Tokyo at night. Based on the Tokyo Night VS Code theme.",
+    "repo": "beekeeper-studio/theme-tokyo-night"
+  },
+  {
+    "id": "nyx",
+    "name": "Nyx",
+    "author": "not-night-but",
+    "description": "Day's typical Nyx theme. Goddess of the night. I would avoid the light version :)",
+    "repo": "not-night-but/bks-nyx-theme"
+  },
+  {
+    "id": "blueberry-banana",
+    "name": "Blueberry Banana",
+    "author": "Beekeeper Studio",
+    "description": "Blueberry Banana is an easy-on-the-eyes theme with a cyberpunkish feeling. A fork of the Blueberry Banana VS Code theme by Peter Shershov.",
+    "repo": "beekeeper-studio/theme-blueberry-banana"
+  },
+  {
+    "id": "glass",
+    "name": "Glass",
+    "author": "Beekeeper Studio",
+    "description": "Frosted, translucent surfaces inspired by macOS.",
+    "repo": "beekeeper-studio/theme-glass"
+  },
+  {
+    "id": "monokai",
+    "name": "Monokai",
+    "author": "Beekeeper Studio",
+    "description": "Vivid pink, green, and yellow accents on a warm charcoal background. Based on the classic Monokai palette.",
+    "repo": "beekeeper-studio/theme-monokai"
+  },
+  {
+    "id": "evening",
+    "name": "Evening",
+    "author": "Beekeeper Studio",
+    "description": "Sunset skies. Tropical. Urban.",
+    "repo": "beekeeper-studio/theme-evening"
+  },
+  {
+    "id": "windows-98",
+    "name": "Windows 98",
+    "author": "Beekeeper Studio",
+    "description": "Inspired by the classic Windows 98 theme. No, it's actually win 98.",
+    "repo": "beekeeper-studio/theme-windows-98"
+  },
+  {
+    "id": "gruvbox",
+    "name": "Gruvbox",
+    "author": "Beekeeper Studio",
+    "description": "Retro and earthy: warm browns and creams with muted red, orange, and yellow accents. Based on the Gruvbox palette.",
+    "repo": "beekeeper-studio/theme-gruvbox"
+  },
+  {
+    "id": "ayu",
+    "name": "Ayu",
+    "author": "Beekeeper Studio",
+    "description": "Clean and minimal, with bright orange accents on soft, uncluttered backgrounds. Based on the Ayu palette.",
+    "repo": "beekeeper-studio/theme-ayu"
+  },
+  {
+    "id": "catppuccin",
+    "name": "Catppuccin",
+    "author": "Beekeeper Studio",
+    "description": "Soothing pastels on soft, low-contrast backgrounds. Uses Catppuccin Latte for light mode and Mocha for dark.",
+    "repo": "beekeeper-studio/theme-catppuccin"
+  },
+  {
+    "id": "nord",
+    "name": "Nord",
+    "author": "Beekeeper Studio",
+    "description": "Cool arctic blues and frosty grays with a calm, muted feel. Based on the Nord palette.",
+    "repo": "beekeeper-studio/theme-nord"
+  },
+  {
+    "id": "ai-psychosis",
+    "name": "AI Psychosis",
+    "author": "Beekeeper Studio",
+    "description": "A theme that commits every AI design trope at once. Purple gradients, glass, glow, sparkles, Inter. For AI maximalists.",
+    "repo": "rathboma/bks-ai-psychosis-theme"
+  },
+  {
+    "id": "hellfire",
+    "name": "Hellfire",
+    "author": "Austin Wilcox",
+    "description": "Doom-inspired. Hellfire reds, gunmetal HUD, nukage green and plasma blue. Rip and tear your queries. AI generated.",
+    "repo": "austinwilcox/hellfire-theme"
+  },
+  {
+    "id": "matrix",
+    "name": "Matrix",
+    "author": "pintamonas4575",
+    "description": "Pure black and phosphor lime green, with a terminal grid and CRT glow. Wake up, Neo.",
+    "repo": "pintamonas4575/beekeeper-studio-matrix-theme"
+  },
+  {
+    "id": "drakon",
+    "name": "Drakon",
+    "author": "Jonathan Hernandez Sanchez",
+    "description": "Dragonglass. Obsidian glass with a single molten accent in the dark; platinum, ink and blood red in the light. Glass panels and luminous hairlines.",
+    "repo": "JonathanHerSa/beekeeper-theme-drakon"
+  }
+]

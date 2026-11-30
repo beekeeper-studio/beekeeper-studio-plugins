@@ -1,9 +1,44 @@
 [
-  {
-    "id": "bks-dba-overview",
-    "name": "DBA Overview",
-    "author": "Jonathan Hernandez Sanchez",
-    "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, top queries, and server KPIs.",
-    "repo": "JonathanHerSa/bks-dba-overview"
-  }
+    {
+        "id": "gatekeeper",
+        "name": "Gatekeeper",
+        "author": "Gldywn",
+        "description": "The database harness for AI agents. Stop gambling with your production database.",
+        "repo": "Gldywn/gatekeeper"
+    },
+    {
+        "id": "explain-visualizer",
+        "name": "Explain Visualizer",
+        "author": "rathboma",
+        "description": "Visualize query execution plans as an interactive diagram, and find the slow parts of a query.",
+        "repo": "rathboma/bk-plugin-explain-visualizer"
+    },
+    {
+        "id": "bk-plugin-pivot-tables",
+        "name": "Pivot Tables",
+        "author": "rathboma",
+        "description": "Build pivot tables from query results, selections, or tables, and export them to Excel, PDF, Markdown, CSV, HTML, or an image.",
+        "repo": "rathboma/bk-plugin-pivot-tables"
+    },
+    {
+        "id": "t3zca-db-manager",
+        "name": "DB Manager Pro",
+        "author": "T3zcaDev",
+        "description": "Live stream cloning, smart backups, schema diff, health auditor, mock data generator, and Docker/.env auto-discovery.",
+        "repo": "JonathanHerSa/bks-db-manager"
+    },
+    {
+        "id": "beekeeper-column-finder",
+        "name": "Column Finder",
+        "author": "Vitor Hugo",
+        "description": "Find columns across PostgreSQL, MySQL, and MariaDB tables and views using read-only schema searches.",
+        "repo": "hugoalves-dev/beekeeper-studio-column-finder"
+    },
+    {
+        "id": "bks-dba-overview",
+        "name": "DBA Overview",
+        "author": "Jonathan Hernandez Sanchez",
+        "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, top queries, and server KPIs.",
+        "repo": "JonathanHerSa/bks-dba-overview"
+    }
 ]
