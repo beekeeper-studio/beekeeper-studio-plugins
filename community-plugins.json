@@ -33,5 +33,12 @@
         "author": "Vitor Hugo",
         "description": "Find columns across PostgreSQL, MySQL, and MariaDB tables and views using read-only schema searches.",
         "repo": "hugoalves-dev/beekeeper-studio-column-finder"
+    },
+    {
+        "id": "bks-dba-overview",
+        "name": "DBA Overview",
+        "author": "Jonathan Hernandez Sanchez",
+        "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, top queries, and server KPIs.",
+        "repo": "JonathanHerSa/bks-dba-overview"
     }
 ]
