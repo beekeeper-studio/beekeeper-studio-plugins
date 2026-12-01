@@ -41,3 +41,15 @@ if [ -n "$DUP_ID" ]; then
   echo "::error file=${REGISTRY_FILE}::Duplicate ${LABEL} id detected '${DUP_ID}'"
   exit 1
 fi
+
+if [ "$REGISTRY_FILE" == "community-plugins.json" ]; then
+  NEW_ID=$(jq -r -n \
+    --slurpfile base base.json \
+    --slurpfile head "$REGISTRY_FILE" \
+    '($head[0]) - ($base[0]) | .[0].id // empty')
+
+  if [[ "$NEW_ID" == bks-* ]]; then
+    echo "::error file=${REGISTRY_FILE}::${LABEL} id '${NEW_ID}' must not start with 'bks-' (reserved prefix)"
+    exit 1
+  fi
+fi
