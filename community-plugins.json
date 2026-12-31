@@ -40,5 +40,12 @@
         "author": "Jonathan Hernandez Sanchez",
         "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, top queries, and server KPIs.",
         "repo": "JonathanHerSa/bks-dba-overview"
+    },
+    {
+        "id": "automatio",
+        "name": "Automatio",
+        "author": "Automatio",
+        "description": "Ask an AI agent about the rows you selected. It can read the web, and its answer opens in a tab.",
+        "repo": "automatio-co/automatio-beekeeper-studio"
     }
 ]
